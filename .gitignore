@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+
+# IDE
+.idea/
+
+# Model
+*.pt
+models/
+
+# Videos
+*.mp4
+*.avi
+input_videos/
+output_videos/
+
+# YOLO
+runs/
