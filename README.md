@@ -1,6 +1,6 @@
-# ⚽ Football Analysis Project
+# Football Analysis Project
 
-## 📌 Introduction
+## Introduction
 
 This project analyzes football match videos using **Computer Vision** and **Machine Learning** techniques.
 
@@ -15,7 +15,7 @@ Key techniques used:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 football-analysis/
@@ -82,7 +82,7 @@ football-analysis/
 
 ---
 
-## 🎬 Demo Output
+## Demo Output
 
 ![Football Analysis Demo](demo_output.png)
 
@@ -90,7 +90,7 @@ football-analysis/
 
 ---
 
-## 🧠 Modules
+## Modules
 
 ### 1️⃣ YOLO — Object Detection
 Detects players, referees, and the football in each frame. YOLO is one of the fastest and most accurate real-time object detection models.
@@ -117,14 +117,14 @@ Using tracked positions across frames to calculate:
 
 ---
 
-## 🤖 Trained Models
+## Trained Models
 
 - **YOLOv8x** — Pretrained model (`yolov8x.pt`) included in root directory
 - Custom fine-tuned weights stored in `models/` and `runs/`
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 - Python >= 3.8
 
